@@ -22,6 +22,7 @@ Connect Well Stockd in your assistant so these skills can read your live fridge,
 - **MCP Server URL:** `https://www.wellstockd.com/api/mcp`
 - **Authentication:** OAuth 2.1 with PKCE (`kitchen.read` for read-only access; `shopping.write` optional if you want to confirm shopping-list additions).
 - **Revoke anytime:** Disconnect in Well Stockd under **Settings › Connected assistants**.
+- **Kiro:** one click adds the connector, then you sign in to Well Stockd in the browser. [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=wellstockd&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.wellstockd.com%2Fapi%2Fmcp%22%7D)
 - Don't have an account yet? [Explore Well Stockd](https://www.wellstockd.com/features?utm_source=wellstockd_skills&utm_medium=skill_docs&utm_campaign=mcp_skills_features) or [start a free account](https://www.wellstockd.com/signup?utm_source=wellstockd_skills&utm_medium=skill_docs&utm_campaign=mcp_skills_signup).
 
 ---
@@ -77,6 +78,11 @@ claude mcp add --transport http wellstockd https://www.wellstockd.com/api/mcp
 - **Read-first by default:** Neither skill modifies your kitchen inventory, recipes, or meal plan (the Well Stockd MCP server does not even expose destructive inventory/recipe endpoints).
 - **Explicit confirmation before every shopping-list write:** Both skills require your explicit approval before calling `add_to_shopping_list`, and disclose Well Stockd's cross-list duplicate merge behavior (if a matching item already exists on any household shopping list — including one already checked off — Well Stockd reopens and updates that item in place rather than creating a duplicate).
 - **Honest date handling:** When multiple packages of a food are combined in `get_kitchen`, Well Stockd reports the earliest package's `best_by` date; the skills explicitly distinguish the earliest package from later packages.
+
+## Privacy and Support
+
+- **Privacy:** Well Stockd's [Privacy Policy](https://www.wellstockd.com/privacy) has a section on the AI assistants you connect.
+- **Support:** [support@wellstockd.com](mailto:support@wellstockd.com), or open an issue in this repository.
 
 ## License
 
