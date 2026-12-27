@@ -1,5 +1,7 @@
 # Well Stockd Kitchen Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-samwylde-wellstockd-skills-bb2bf04d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-samwylde-wellstockd-skills-bb2bf04d)
+
 Free, open-source, auditable AI agent skills for everyday home cooking — designed to pair with the [Well Stockd OAuth MCP connector](https://www.wellstockd.com/features?utm_source=wellstockd_skills&utm_medium=skill_docs&utm_campaign=mcp_skills_readme) (`https://www.wellstockd.com/api/mcp`).
 
 Both skills are pure Markdown (`SKILL.md` only): **no executable code, no hidden network calls, no background telemetry inside the skill, and MIT-licensed** so you can read every line before installing.
